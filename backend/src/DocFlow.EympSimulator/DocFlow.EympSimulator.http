@@ -1,0 +1,6 @@
+@DocFlow.EympSimulator_HostAddress = http://localhost:5260
+
+GET {{DocFlow.EympSimulator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
