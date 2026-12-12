@@ -8,5 +8,6 @@ public enum RequestStatus
     Completed = 3,
     PartiallyCompleted = 4,
 
-    failed = 5
+    Failed = 5
+   
 }
